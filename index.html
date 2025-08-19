@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gargi's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header/Navbar -->
+    <header>
+        <nav>
+            <div class="left">Gargi's Portfolio</div>
+            <div class="hamburger">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+            <div class="right">
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#experience">experience</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <button id="theme-toggle">🌙</button>
+
+                </ul>
+            </div>
+        </nav>
+
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="firstSection">
+        <div class="leftSection">
+            Hi, My name is <span class="purple">Gargi Mishra.</span>
+            <div>I am a passionate</div>
+            <div id="element"></div>
+        </div>
+        <div class="rightSection">
+            <img src="bg.jpg" alt="Gargi's Photo">
+        </div>
+    </section>
+    <hr>
+    <!-- Skills Section -->
+    <section id="skills">
+        <h1>My Skills</h1>
+        <div class="skills-container">
+            <div class="skill-card">
+                <h2>HTML</h2>
+                <div class="progress-bar">
+                    <div class="progress html"></div>
+                </div>
+                <span>90%</span>
+            </div>
+
+            <div class="skill-card">
+                <h2>CSS</h2>
+                <div class="progress-bar">
+                    <div class="progress css"></div>
+                </div>
+                <span>85%</span>
+            </div>
+
+            <div class="skill-card">
+                <h2>JavaScript</h2>
+                <div class="progress-bar">
+                    <div class="progress js"></div>
+                </div>
+                <span>75%</span>
+            </div>
+
+            <div class="skill-card">
+                <h2>React</h2>
+                <div class="progress-bar">
+                    <div class="progress react"></div>
+                </div>
+                <span>70%</span>
+            </div>
+
+            <div class="skill-card">
+                <h2>Expree Js</h2>
+                <div class="progress-bar">
+                    <div class="progress ejs"></div>
+                </div>
+                <span>67%</span>
+            </div>
+
+            <div class="skill-card">
+                <h2>MySQL</h2>
+                <div class="progress-bar">
+                    <div class="progress mysql"></div>
+                </div>
+                <span>50%</span>
+            </div>
+
+            <div class="skill-card">
+                <h2>Angular</h2>
+                <div class="progress-bar">
+                    <div class="progress angular"></div>
+                </div>
+                <span>40%</span>
+            </div>
+            <div class="skill-card">
+                <h2>Springboot</h2>
+                <div class="progress-bar">
+                    <div class="progress springboot"></div>
+                </div>
+                <span>40%</span>
+            </div>
+        </div>
+    </section>
+    <hr>
+
+    <!-- Education Section -->
+    <section id="education" class="educationSection">
+        <h1>Education</h1>
+        <div class="edu-card">
+            <h2>Jawaharlal Nehru University (JNU)</h2>
+            <p>MCA | 2023 - 2025 | 72%</p>
+        </div>
+        <div class="edu-card">
+            <h2>CSJM University, Kanpur</h2>
+            <p>BCA | 2018 - 2021 | 65%</p>
+        </div>
+    </section>
+    <hr>
+
+    <section id="experience" class="work-experience">
+
+        <h1>Work Experience</h1>
+
+        <div class="timeline">
+            <!-- Internship Card -->
+            <div class="timeline-item">
+                <div class="timeline-icon">👩‍💻</div>
+                <div class="timeline-content">
+                    <h3>MIS Intern</h3>
+                    <h4>i-Saksham Education & Learning Foundation</h4>
+                    <span class="date">(March 2025 – Present)</span>
+                    <p>
+                        Worked on the MIS platform to design and manage forms using
+                        <b>Angular</b>, <b>Spring Boot</b>, and <b>MySQL</b>.
+                        Improved data efficiency and streamlined reporting processes.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <hr>
+    <!-- Contact Section -->
+    <section id="contact" class="contactSection">
+        <h1>Contact Me</h1>
+        <p>Email:2023aspire194@gmail.com</p>
+        <p>Phone: +91-8601860318</p>
+        <div class="social-icons">
+            <a href="https://github.com/gargi704" target="_blank">GitHub</a> |
+            <a href="https://www.linkedin.com/in/gargi-mishra-92476129b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                target="_blank">LinkedIn</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Gargi | All Rights Reserved</p>
+    </footer>
+
+    <!-- Typed.js Animation -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Full-Stack Developer'],
+            typeSpeed: 50,
+            loop: true
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

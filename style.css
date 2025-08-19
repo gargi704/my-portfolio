@@ -1,0 +1,635 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0a0a23;
+  color: white;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111;
+  padding: 20px;
+}
+
+nav .left {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav .right ul {
+  display: flex;
+  list-style: none;
+}
+
+nav .right ul li {
+  margin: 0 15px;
+}
+
+nav .right ul li a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+nav .right ul li a:hover {
+  color: rgb(170, 107, 228);
+  font-size: 1.01rem;
+}
+
+/* First Section */
+.firstSection {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 60px 0;
+}
+
+.leftSection {
+  font-size: 2rem;
+}
+
+.purple {
+  color: rgb(170, 107, 228);
+}
+
+.rightSection img {
+  width: 250px;
+  border-radius: 50%;
+  border: 3px solid #0a0a23;
+  ;
+}
+
+/* Section Styles */
+section {
+  padding: 60px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #ff9800;
+}
+
+/* Education / Experience Cards */
+.edu-card,
+.exp-card {
+  background: #1e1e2f;
+  padding: 20px;
+  margin: 15px auto;
+  border-radius: 10px;
+  max-width: 600px;
+}
+
+.educationSection h1 {
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+  color: rgb(170, 107, 228);
+}
+
+/* Contact */
+.contactSection p,
+.social-icons {
+  margin: 10px 0;
+}
+
+.social-icons a {
+  color: #9c97f1;
+}
+
+.contactSection h1 {
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+  color: rgb(170, 107, 228);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  margin-top: 20px;
+}
+
+/* Skills Section */
+#skills {
+  padding: 60px 20px;
+  background-color: #0a0a23;
+  text-align: center;
+}
+
+#skills h1 {
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+  color: rgb(170, 107, 228);
+}
+
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.skill-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.skill-card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #e4e4e4;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress {
+  height: 100%;
+  border-radius: 6px;
+}
+
+.progress.html {
+  width: 90%;
+  background: #ff5722;
+}
+
+.progress.css {
+  width: 85%;
+  background: #2965f1;
+}
+
+.progress.js {
+  width: 75%;
+  background: #f0db4f;
+}
+
+.progress.react {
+  width: 70%;
+  background: #61dafb;
+}
+
+
+.progress.ejs {
+  width: 70%;
+  background: #307fed;
+}
+
+.progress.mysql {
+  width: 70%;
+  background: #3630ed;
+}
+
+.progress.angular {
+  width: 70%;
+  background: #ed3043;
+}
+
+.progress.springboot {
+  width: 70%;
+  background: #dd266f;
+}
+
+.skill-card span {
+  font-weight: bold;
+  color: #666;
+}
+
+#work {
+  padding: 60px 20px;
+  background-color: #0a0a23;
+  text-align: center;
+}
+
+.work-experience {
+  text-align: center;
+  padding: 80px 0;
+  background: #000021;
+  color: white;
+}
+
+
+.work-experience h1 {
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+  color: rgb(170, 107, 228);
+}
+
+.timeline {
+  max-width: 900px;
+  margin: auto;
+  position: relative;
+  padding-left: 30px;
+  border-left: 3px solid #9c97f1;
+}
+
+.timeline-item {
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.timeline-icon {
+  position: absolute;
+  left: -20px;
+  top: 0;
+  background: #0e0e2c;
+  color: #9c97f1;
+  font-size: 1.5rem;
+  padding: 10px;
+  border-radius: 50%;
+  border: 2px solid #9c97f1;
+}
+
+.timeline-content {
+  background: #12123a;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.4);
+  text-align: left;
+  margin-left: 40px;
+  transition: transform 0.3s ease;
+}
+
+.timeline-content:hover {
+  transform: translateY(-5px);
+}
+
+.timeline-content h3 {
+  color: #fff;
+  font-size: 1.4rem;
+  margin-bottom: 5px;
+}
+
+.timeline-content h4 {
+  color: #aaa;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.timeline-content .date {
+  display: block;
+  font-size: 0.9rem;
+  color: #9c97f1;
+  margin-bottom: 10px;
+}
+
+.timeline-content p {
+  font-size: 1rem;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+/* Active Navbar Link */
+nav .right ul li a.active {
+  color: rgb(170, 107, 228);
+  font-weight: bold;
+}
+
+/* Scroll Animation */
+section {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Skill Bars Initially Empty */
+.progress {
+  width: 0;
+  transition: width 2s ease-in-out;
+}
+
+/* Light Theme Base */
+.light-theme {
+  background: #ffffff;
+  color: #000;
+}
+
+/* Navbar & Footer always dark */
+nav,
+footer {
+  background: #111 !important;
+  color: white !important;
+}
+
+/* Navbar links in dark nav */
+nav .right ul li a {
+  color: white;
+}
+
+nav .right ul li a.active {
+  color: rgb(170, 107, 228);
+  ;
+  font-weight: bold;
+}
+
+/* Light Theme Sections */
+.light-theme #home,
+.light-theme #skills,
+.light-theme #education,
+.light-theme #work,
+.light-theme #contact {
+  background: #f9f9f9;
+  color: #000;
+}
+
+/* Work Experience Light Mode */
+.light-theme .work-experience {
+  background: #f1f1f1;
+  color: #000;
+}
+
+.light-theme .timeline-content {
+  background: #fff;
+  color: #000;
+}
+
+/* Skill Cards Light Mode */
+.light-theme .skill-card {
+  background: #fff;
+  color: #000;
+}
+
+/* Education section - Light Theme */
+.light-theme .educationSection .edu-card {
+  background: #fff !important;
+  /* white background */
+  color: #000 !important;
+  /* black text */
+  border: 1px solid #ddd;
+  /* halka border for clean look */
+}
+
+#home {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* ==================== Responsive CSS ==================== */
+
+/* Mobile first: screens smaller than 768px */
+@media (max-width: 767px) {
+
+  /* Navbar */
+  nav {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+  }
+
+  nav .right ul {
+    display: none;
+    /* hide menu initially */
+    flex-direction: column;
+    width: 100%;
+    background: #111;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    padding: 10px 0;
+  }
+
+  nav .right ul li {
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  /* Hamburger icon */
+  .hamburger {
+    display: block;
+    cursor: pointer;
+    font-size: 1.8rem;
+  }
+
+  .hamburger div {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 5px 0;
+    transition: 0.4s;
+  }
+
+  /* First Section */
+  .firstSection {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .rightSection img {
+    width: 180px;
+    margin-top: 20px;
+  }
+
+  .leftSection {
+    font-size: 1.6rem;
+  }
+
+  /* Section Padding */
+  section {
+    padding: 40px 20px;
+  }
+
+  /* Education / Experience Cards */
+  .edu-card,
+  .exp-card {
+    max-width: 100%;
+    padding: 15px;
+  }
+
+  /* Skills Section */
+  .skills-container {
+    grid-template-columns: 1fr;
+    /* single column for small screens */
+    gap: 20px;
+  }
+
+  .skill-card h2 {
+    font-size: 1.1rem;
+  }
+
+  .progress-bar {
+    height: 8px;
+  }
+
+  /* Timeline */
+  .timeline {
+    padding-left: 15px;
+    border-left: 2px solid #9c97f1;
+  }
+
+  .timeline-content {
+    margin-left: 30px;
+  }
+}
+
+/* Tablets: screens 768px to 1023px */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+  /* First Section */
+  .firstSection {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 50px 20px;
+  }
+
+  .leftSection {
+    font-size: 1.8rem;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+
+  .rightSection img {
+    width: 220px;
+    margin-top: 0;
+  }
+
+  /* Skills Grid */
+  .skills-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .edu-card,
+  .exp-card {
+    max-width: 90%;
+  }
+}
+
+/* Large screens: 1024px and above */
+@media (min-width: 1024px) {
+
+  .skills-container {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    /* original width */
+    gap: 30px;
+  }
+
+  .firstSection {
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 60px 0;
+  }
+
+  .leftSection {
+    font-size: 2rem;
+  }
+
+  .rightSection img {
+    width: 250px;
+  }
+
+  /* Navbar right links always flex */
+  nav .right ul {
+    display: flex !important;
+    position: static;
+    flex-direction: row;
+    background: none;
+    width: auto;
+    padding: 0;
+  }
+
+  /* Hamburger Menu only for mobile/tablet */
+  .hamburger {
+    display: none;
+    /* Desktop pe hidden */
+    flex-direction: column;
+    cursor: pointer;
+    z-index: 1001;
+  }
+
+  .hamburger div {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 4px 0;
+    transition: 0.4s;
+  }
+
+  /* Mobile/Tablet Navbar */
+  @media (max-width: 1023px) {
+    nav .right ul {
+      flex-direction: column;
+      position: fixed;
+      top: 0;
+      right: -250px;
+      /* initially hidden */
+      width: 200px;
+      height: 100%;
+      background: #111;
+      padding-top: 60px;
+      transition: right 0.3s ease;
+      box-shadow: -4px 0 12px rgba(0, 0, 0, 0.3);
+      z-index: 1000;
+    }
+
+    nav .right ul.show {
+      right: 0;
+      /* slide in on toggle */
+    }
+
+    nav .right ul li {
+      margin: 20px 0;
+      text-align: center;
+    }
+
+    nav .right ul li a {
+      color: white;
+      font-size: 1.2rem;
+      display: block;
+      padding: 8px 0;
+    }
+
+    nav .hamburger {
+      display: flex;
+    }
+  }
+
+
+  /* Desktop Navbar (default) */
+  @media (min-width: 1024px) {
+    .hamburger {
+      display: none;
+    }
+
+    nav .right ul {
+      position: static;
+      flex-direction: row;
+      display: flex !important;
+      height: auto;
+      width: auto;
+      padding: 0;
+      box-shadow: none;
+    }
+  }
+}
